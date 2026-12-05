@@ -1,5 +1,5 @@
 products = [
-    {"id": 101, "name": "Laptop", "price": 45000},
+    {"id": 101, "name": "Laptop", "price": 40000},
     {"id": 102, "name": "Mouse", "price": 500},
     {"id": 103, "name": "Keyboard", "price": 1200},
 ]
